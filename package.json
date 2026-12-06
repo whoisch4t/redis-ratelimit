@@ -1,0 +1,24 @@
+{
+  "name": "redis-ratelimit",
+  "version": "0.1.0",
+  "description": "Atomic token bucket rate limiter and middleware backed by Redis Lua",
+  "author": "whoisch4t",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "redis",
+    "rate-limit",
+    "token-bucket",
+    "lua",
+    "middleware"
+  ],
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  }
+}
